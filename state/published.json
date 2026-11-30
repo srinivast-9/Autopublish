@@ -1319,6 +1319,37 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-11-29",
+      "kind": "puzzle",
+      "topic_id": "puzzle-e8FbA",
+      "title": "Only One Line Wins: Mate in 1",
+      "video_id": "ybtWXI-opD8",
+      "url": "https://www.youtube.com/watch?v=ybtWXI-opD8",
+      "published_at": "2026-11-30T07:06:46.540555+05:30",
+      "qa": {
+        "duration_seconds": 26.51,
+        "bytes": 1844948,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "e8FbA",
+      "puzzle_rating": 1967,
+      "puzzle_signature": "9a9319215ddaea44ef589be7dbbd6eb9ea7ee76750d4b9ce8cdb5eb76d2d7248",
+      "puzzle_position_signature": "68fa80de3e95b94f629ed6bfaec39d7de28b2d745f4522ed37cfd003813d21a7",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "oneMove",
+        "mateIn1",
+        "master"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-online",
+      "start_position_thumbnail_set": true
     }
   ]
 }
