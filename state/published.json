@@ -1377,6 +1377,38 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-01",
+      "kind": "puzzle",
+      "topic_id": "puzzle-KlgLd",
+      "title": "The Loose Defender | Mate in 1",
+      "video_id": "y-5sSehikKo",
+      "url": "https://www.youtube.com/watch?v=y-5sSehikKo",
+      "published_at": "2026-12-02T03:20:28.415421+05:30",
+      "qa": {
+        "duration_seconds": 25.84,
+        "bytes": 1950031,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "KlgLd",
+      "puzzle_rating": 1948,
+      "puzzle_signature": "4c16c4fdfc8af20383a454dd091f9af01812efc450eccce11b2d85f641627365",
+      "puzzle_position_signature": "87e2bc681a7fa657b87d3b948a5906141a920ae90f03beb25bff9fe102a070b4",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "oneMove",
+        "mateIn1",
+        "hangingPiece",
+        "master"
+      ],
+      "puzzle_primary_theme": "hangingPiece",
+      "music_track": "ncs-done",
+      "start_position_thumbnail_set": true
     }
   ]
 }
