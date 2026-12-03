@@ -1436,6 +1436,39 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-03",
+      "kind": "puzzle",
+      "topic_id": "puzzle-ClToL",
+      "title": "Only One Line Wins: Mate in 1",
+      "video_id": "hTBjryr38KY",
+      "url": "https://www.youtube.com/watch?v=hTBjryr38KY",
+      "published_at": "2026-12-04T01:20:23.188627+05:30",
+      "qa": {
+        "duration_seconds": 26.54,
+        "bytes": 1926951,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "ClToL",
+      "puzzle_rating": 1843,
+      "puzzle_signature": "45c7269378fc9a701ef8253c5df46967fc46a8892f5426814a9c271a24290db5",
+      "puzzle_position_signature": "b39592d7befa21a4e0bd8a8e2f94620c7a25c4faff893501d9291760c89e15e3",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "operaMate",
+        "epauletteMate",
+        "oneMove",
+        "mateIn1",
+        "pillsburysMate"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-free",
+      "start_position_thumbnail_set": true
     }
   ]
 }
