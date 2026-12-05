@@ -1496,6 +1496,36 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-05",
+      "kind": "puzzle",
+      "topic_id": "puzzle-7aols",
+      "title": "One Fork, Forced Mate in 2?",
+      "video_id": "mG4dwIlPT1s",
+      "url": "https://www.youtube.com/watch?v=mG4dwIlPT1s",
+      "published_at": "2026-12-06T00:58:22.202774+05:30",
+      "qa": {
+        "duration_seconds": 35.34,
+        "bytes": 2438716,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 3,
+        "music_included": true
+      },
+      "puzzle_id": "7aols",
+      "puzzle_rating": 1640,
+      "puzzle_signature": "31aaa60e930e3b3e36374e799bee3e41173d9ec1d8dee7f1c4956dc8bb589bd7",
+      "puzzle_position_signature": "c5792110358d83ea7272b19eb03188fa2832f57bec7e180ba87db4b4e361aa0a",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn2",
+        "fork"
+      ],
+      "puzzle_primary_theme": "fork",
+      "music_track": "ncs-online",
+      "start_position_thumbnail_set": true
     }
   ]
 }
