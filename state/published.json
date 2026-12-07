@@ -1553,6 +1553,35 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-07",
+      "kind": "puzzle",
+      "topic_id": "puzzle-VBQOC",
+      "title": "Only One Line Wins: Mate in 2",
+      "video_id": "y1ZWgGNTtbo",
+      "url": "https://www.youtube.com/watch?v=y1ZWgGNTtbo",
+      "published_at": "2026-12-08T05:28:34.112969+05:30",
+      "qa": {
+        "duration_seconds": 37.1,
+        "bytes": 2211571,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 3,
+        "music_included": true
+      },
+      "puzzle_id": "VBQOC",
+      "puzzle_rating": 1640,
+      "puzzle_signature": "f69ce3d03c31e7a951638d7cec6f550500899fc4aabb0afe32645698e64bb5ec",
+      "puzzle_position_signature": "f849f9efaf082651c1fa80d3fb3cec93c134a9fede6930c5b986751c7d1936df",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn2"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-done",
+      "start_position_thumbnail_set": true
     }
   ]
 }
