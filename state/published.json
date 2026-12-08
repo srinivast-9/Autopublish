@@ -1582,6 +1582,33 @@
       "puzzle_primary_theme": null,
       "music_track": "ncs-done",
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-08",
+      "kind": "opening",
+      "topic_id": "latvian-gambit",
+      "title": "Latvian Gambit: A Sharp Counterattack After 1.e4 e5",
+      "video_id": "Dvk5O-Xs1c8",
+      "url": "https://www.youtube.com/watch?v=Dvk5O-Xs1c8",
+      "published_at": "2026-12-09T04:04:44.205897+05:30",
+      "qa": {
+        "duration_seconds": 140.76,
+        "bytes": 7946014,
+        "width": 1920,
+        "height": 1080,
+        "checkmate_confirmed": false,
+        "plies": 15,
+        "music_included": false
+      },
+      "puzzle_id": null,
+      "puzzle_rating": null,
+      "puzzle_signature": null,
+      "puzzle_position_signature": null,
+      "puzzle_source": null,
+      "puzzle_themes": [],
+      "puzzle_primary_theme": null,
+      "music_track": null,
+      "start_position_thumbnail_set": true
     }
   ]
 }
