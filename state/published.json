@@ -1640,6 +1640,33 @@
       "puzzle_primary_theme": null,
       "music_track": "ncs-free",
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-10",
+      "kind": "opening",
+      "topic_id": "budapest-gambit",
+      "title": "Budapest Gambit: Active Development Against 1.d4",
+      "video_id": "DvL3l6Wg9bg",
+      "url": "https://www.youtube.com/watch?v=DvL3l6Wg9bg",
+      "published_at": "2026-12-10T20:16:28.985732+05:30",
+      "qa": {
+        "duration_seconds": 186.84,
+        "bytes": 10359264,
+        "width": 1920,
+        "height": 1080,
+        "checkmate_confirmed": false,
+        "plies": 23,
+        "music_included": false
+      },
+      "puzzle_id": null,
+      "puzzle_rating": null,
+      "puzzle_signature": null,
+      "puzzle_position_signature": null,
+      "puzzle_source": null,
+      "puzzle_themes": [],
+      "puzzle_primary_theme": null,
+      "music_track": null,
+      "start_position_thumbnail_set": true
     }
   ]
 }
