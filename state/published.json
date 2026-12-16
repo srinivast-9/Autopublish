@@ -1784,6 +1784,36 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-15",
+      "kind": "puzzle",
+      "topic_id": "puzzle-JS7Ul",
+      "title": "Only One Line Wins: Mate in 1",
+      "video_id": "TZOeA-OmKEQ",
+      "url": "https://www.youtube.com/watch?v=TZOeA-OmKEQ",
+      "published_at": "2026-12-16T10:00:15.655316+05:30",
+      "qa": {
+        "duration_seconds": 27.02,
+        "bytes": 1951612,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "JS7Ul",
+      "puzzle_rating": 2394,
+      "puzzle_signature": "51c9d7601eb4dba3ec84af99e371fd9d5919a2f0742bddcf6265fccb136802e4",
+      "puzzle_position_signature": "ccb256713bddb50f94fc72496c2ab1c53e93256eac47a630eb6cef36f7d5c1a2",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn1",
+        "oneMove"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-free",
+      "start_position_thumbnail_set": true
     }
   ]
 }
