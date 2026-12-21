@@ -1957,6 +1957,37 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-21",
+      "kind": "puzzle",
+      "topic_id": "puzzle-oPQ67",
+      "title": "Find the Hidden Mate in 1",
+      "video_id": "f1HByEl9k9k",
+      "url": "https://www.youtube.com/watch?v=f1HByEl9k9k",
+      "published_at": "2026-12-22T00:52:44.223451+05:30",
+      "qa": {
+        "duration_seconds": 26.68,
+        "bytes": 1851436,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "oPQ67",
+      "puzzle_rating": 2064,
+      "puzzle_signature": "ebbffbbaeab934507dbd9ced4c3b7bccf73cacc118f9afd676b3c6c4470df47f",
+      "puzzle_position_signature": "0a78844382872e3cd69a56d4ec5ffeb8bbc76d8020fd6b02ee7f9182a69a71a1",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "oneMove",
+        "mateIn1",
+        "master"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-free",
+      "start_position_thumbnail_set": true
     }
   ]
 }
