@@ -1988,6 +1988,33 @@
       "puzzle_primary_theme": null,
       "music_track": "ncs-free",
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-22",
+      "kind": "opening",
+      "topic_id": "benko-gambit",
+      "title": "Benko Gambit: Long-Term Pressure on the Queenside",
+      "video_id": "977IUBXI-zg",
+      "url": "https://www.youtube.com/watch?v=977IUBXI-zg",
+      "published_at": "2026-12-22T22:39:38.332063+05:30",
+      "qa": {
+        "duration_seconds": 175.03,
+        "bytes": 9480502,
+        "width": 1920,
+        "height": 1080,
+        "checkmate_confirmed": false,
+        "plies": 24,
+        "music_included": false
+      },
+      "puzzle_id": null,
+      "puzzle_rating": null,
+      "puzzle_signature": null,
+      "puzzle_position_signature": null,
+      "puzzle_source": null,
+      "puzzle_themes": [],
+      "puzzle_primary_theme": null,
+      "music_track": null,
+      "start_position_thumbnail_set": true
     }
   ]
 }
