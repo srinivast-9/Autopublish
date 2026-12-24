@@ -2015,6 +2015,36 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-23",
+      "kind": "puzzle",
+      "topic_id": "puzzle-AdugB",
+      "title": "Find the Hidden Mate in 1",
+      "video_id": "0qEs2gkVwko",
+      "url": "https://www.youtube.com/watch?v=0qEs2gkVwko",
+      "published_at": "2026-12-24T09:06:28.312823+05:30",
+      "qa": {
+        "duration_seconds": 26.83,
+        "bytes": 1832845,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "AdugB",
+      "puzzle_rating": 1808,
+      "puzzle_signature": "6a1e68c4bf369f02bd3d4a1f155888539163281c35bc8c9826dbeffc927d5f43",
+      "puzzle_position_signature": "de9a268d3697860e32a88bbda5652387216340c08ecdb7a291b0d7bfc0006526",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn1",
+        "oneMove"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-online",
+      "start_position_thumbnail_set": true
     }
   ]
 }
