@@ -2102,6 +2102,33 @@
       "puzzle_primary_theme": null,
       "music_track": "ncs-done",
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-26",
+      "kind": "opening",
+      "topic_id": "budapest-gambit",
+      "title": "Budapest Gambit: Active Development Against 1.d4",
+      "video_id": "e0_cIaCKSRc",
+      "url": "https://www.youtube.com/watch?v=e0_cIaCKSRc",
+      "published_at": "2026-12-26T20:39:13.706135+05:30",
+      "qa": {
+        "duration_seconds": 195.74,
+        "bytes": 10567142,
+        "width": 1920,
+        "height": 1080,
+        "checkmate_confirmed": false,
+        "plies": 23,
+        "music_included": false
+      },
+      "puzzle_id": null,
+      "puzzle_rating": null,
+      "puzzle_signature": null,
+      "puzzle_position_signature": null,
+      "puzzle_source": null,
+      "puzzle_themes": [],
+      "puzzle_primary_theme": null,
+      "music_track": null,
+      "start_position_thumbnail_set": true
     }
   ]
 }
