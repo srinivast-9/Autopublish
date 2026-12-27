@@ -2129,6 +2129,36 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-27",
+      "kind": "puzzle",
+      "topic_id": "puzzle-FNDB9",
+      "title": "One Winning Line: Mate in 1",
+      "video_id": "TpxXyhlAKwU",
+      "url": "https://www.youtube.com/watch?v=TpxXyhlAKwU",
+      "published_at": "2026-12-27T19:20:17.011278+05:30",
+      "qa": {
+        "duration_seconds": 27.59,
+        "bytes": 1821413,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "FNDB9",
+      "puzzle_rating": 1761,
+      "puzzle_signature": "05aaf14b29acdb0364cbb0099ccc4bb514c6bacedfc9a9bf0be36224a5769ead",
+      "puzzle_position_signature": "1d37f9fe7260f5f7a8aa21b23beca13a1e2c959c61ed82af0a3653106365a546",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn1",
+        "oneMove"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-free",
+      "start_position_thumbnail_set": true
     }
   ]
 }
