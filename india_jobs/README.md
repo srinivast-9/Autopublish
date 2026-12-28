@@ -25,7 +25,19 @@ The workflow polls every 30 minutes (at minutes 17 and 47). It publishes at most
 3. On a trusted computer, install the requirements and run:
 
    ```bash
+   # Ubuntu/Debian: install venv support if needed
+   sudo apt update
+   sudo apt install -y python3-venv python3-full
+
+   # Create and activate an isolated environment
+   python3 -m venv .venv
+   source .venv/bin/activate
+
+   # Install dependencies inside the virtual environment
+   python -m pip install --upgrade pip
    python -m pip install -r india_jobs/requirements.txt
+
+   # Authorise the correct YouTube channel
    python india_jobs/bootstrap_oauth.py --client-secrets /path/to/client_secret.json
    ```
 
