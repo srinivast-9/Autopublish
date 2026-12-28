@@ -694,6 +694,41 @@
       "status": "skipped",
       "reason": "No approved recruiting-organisation link was present",
       "checked_at": "2026-12-28T09:12:13Z"
+    },
+    "5c9309d9c102a161a9c59cae": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:11:40Z"
+    },
+    "c3bf48179d2c5d48711b584b": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:19:22Z"
+    },
+    "b720e29d9edccdb247728c6c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:19:22Z"
+    },
+    "f359eeda6684d2bfab5a3d9e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:19:22Z"
+    },
+    "4f73dbb33ba281e41a8a2694": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:19:22Z"
+    },
+    "474a4ccd90e1fb46698c5273": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:19:24Z"
+    },
+    "ddc0783bbef46624305fe1b0": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-28T20:23:25Z"
     }
   },
   "pending": null
