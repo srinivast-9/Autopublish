@@ -1,6 +1,6 @@
 {
   "brand": "Bharat Hiring Brief",
-  "min_vacancies": 500,
+  "min_vacancies": 100,
   "max_official_links_to_check": 6,
   "voice": "en-IN-PrabhatNeural",
   "poll_interval_minutes": 30,
