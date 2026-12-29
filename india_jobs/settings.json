@@ -76,7 +76,8 @@
     "nationalfertilizers.com",
     "rcfltd.com",
     "bpclcareers.in",
-    "shipyard.gov.in"
+    "shipyard.gov.in",
+    "nmdc.co.in"
   ],
   "known_national_hosts": [
     "upsc.gov.in",
@@ -109,7 +110,8 @@
     "irdai.gov.in",
     "sebi.gov.in",
     "fci.gov.in",
-    "mha.gov.in"
+    "mha.gov.in",
+    "nmdc.co.in"
   ],
   "discovery_urls": [
     "https://www.freejobalert.com/LATEST-NOTIFICATIONS/",
