@@ -774,6 +774,7 @@ def self_test() -> None:
     assert not host_allowed("https://bihar.gov.in/recruitment/")
     assert category_for("SBI recruitment", "sbi.co.in") == "BANKS"
     assert category_for("Railway recruitment", "rrbcdg.gov.in") == "RAILWAY"
+    assert host_allowed("https://www.nmdc.co.in/careers") is True
     log("Self-test passed.")
 
 def main() -> None:
@@ -797,6 +798,16 @@ def main() -> None:
         state["pending"] = job
         save_state(state)
     log(f"Preparing {job['organisation']} | {job['category']} | {job['vacancies']:,} vacancies")
+    summary_path = os.getenv("GITHUB_STEP_SUMMARY")
+    if summary_path:
+        with open(summary_path, "a", encoding="utf-8") as summary:
+            summary.write("## Bharat Hiring Brief — publishing candidate\\n\\n")
+            summary.write(
+                f"- Organisation: {job['organisation']}\\n"
+                f"- Category: {job['category']}\\n"
+                f"- Vacancies: {job['vacancies']:,}\\n"
+                f"- Official source: {job['official_url']}\\n"
+            )
     run_one(service, state, job)
 
 if __name__ == "__main__":
