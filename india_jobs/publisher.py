@@ -20,7 +20,8 @@ import time
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, parse_qs, unquote
+from html import unescape
 
 import edge_tts
 import fitz
@@ -108,6 +109,42 @@ def safe_get(url: str) -> requests.Response:
     response.raise_for_status()
     return response
 
+def _candidate_urls_from_anchor(anchor, page_url: str) -> list[str]:
+    """Extract direct official URLs, including common redirect/data attributes."""
+    raw_values = []
+    for attr in ("href", "data-href", "data-url", "data-link", "data-target"):
+        value = anchor.get(attr)
+        if value:
+            raw_values.append(str(value).strip())
+    onclick = anchor.get("onclick", "")
+    if onclick:
+        raw_values.extend(re.findall(r"""https?://[^\\s"'<>\\)]+""", str(onclick)))
+    results = []
+    for raw in raw_values:
+        raw = unescape(raw).replace("&amp;", "&")
+        candidates = [urljoin(page_url, raw)]
+        # Unwrap common redirect query parameters, but never publish the wrapper.
+        for _ in range(3):
+            expanded = []
+            for candidate in candidates:
+                parsed = urlparse(candidate)
+                query = parse_qs(parsed.query)
+                for key in ("url", "u", "target", "dest", "destination", "redirect", "link", "apply"):
+                    for value in query.get(key, []):
+                        decoded = unquote(value)
+                        if decoded.startswith(("https://", "http://")):
+                            expanded.append(decoded)
+                if candidate not in results:
+                    results.append(candidate)
+            if not expanded:
+                break
+            candidates = expanded
+        for candidate in candidates:
+            if candidate not in results:
+                results.append(candidate)
+    return results
+
+
 def official_links_from_discovery(article_url: str) -> list[str]:
     p = urlparse(article_url)
     if p.scheme != "https" or not ((p.hostname or "").lower() == "freejobalert.com"
@@ -119,16 +156,26 @@ def official_links_from_discovery(article_url: str) -> list[str]:
     if final_host != "freejobalert.com" and not final_host.endswith(".freejobalert.com"):
         raise ValueError("Discovery page redirected to an unexpected host")
     soup = BeautifulSoup(response.text, "html.parser")
-    found = []
-    anchors = []
-    for anchor in soup.find_all("a", href=True):
-        url = urljoin(response.url, anchor["href"].strip())
-        if host_allowed(url) and url not in found:
-            label = anchor.get_text(" ", strip=True).lower()
-            priority = 0 if re.search(r"official|notification|advertisement|apply online|pdf|recruitment", label) else 1
-            anchors.append((priority, url))
-    anchors.sort(key=lambda item: item[0])
-    return [url for _, url in anchors[:CONFIG["max_official_links_to_check"]]]
+    scored = {}
+    for anchor in soup.find_all("a"):
+        label = anchor.get_text(" ", strip=True).lower()
+        for url in _candidate_urls_from_anchor(anchor, response.url):
+            if not host_allowed(url):
+                continue
+            priority = 0 if re.search(
+                r"official|notification|advertisement|apply online|download|recruitment|career",
+                label, re.I
+            ) else 1
+            scored[url] = min(priority, scored.get(url, 9))
+    # Also inspect structured metadata and embedded JSON values for direct
+    # official URLs; only allowlisted HTTPS destinations survive.
+    for raw in re.findall(r"""https?[^"'\\s<>]+""", response.text):
+        candidate = unescape(raw).replace("\\/", "/").replace("&amp;", "&")
+        candidate = candidate.rstrip("),;")
+        if host_allowed(candidate):
+            scored.setdefault(candidate, 2)
+    return [url for url, _ in sorted(scored.items(), key=lambda item: (item[1], item[0]))
+            ][:CONFIG["max_official_links_to_check"]]
 
 def extract_official_content(url: str) -> tuple[str, str, str]:
     response = safe_get(url)
@@ -663,23 +710,42 @@ def discover_next(state: dict) -> dict | None:
             if target not in seen:
                 seen.add(target)
                 entries.append({"link": target})
+    log(f"Discovered {len(entries)} candidate detail links from the configured listing pages.")
+    checked_count = 0
+    retryable_count = 0
     for entry in entries[:CONFIG["max_discovery_entries"]]:
+        checked_count += 1
         source_ref = entry.get("link", "")
         if not source_ref:
             continue
         discovery_key = hashlib.sha256(source_ref.encode()).hexdigest()[:24]
-        if discovery_key in state["done"]:
-            continue
+        prior = state["done"].get(discovery_key)
+        if prior:
+            status = prior.get("status", "completed") if isinstance(prior, dict) else "completed"
+            if status in {"completed", "published", "duplicate"}:
+                continue
+            # A skipped notice is not permanently discarded. Recheck it after
+            # a cooldown because official sites and source links can recover.
+            checked = prior.get("checked_at", "") if isinstance(prior, dict) else ""
+            if checked:
+                try:
+                    checked_at = datetime.fromisoformat(checked.replace("Z", "+00:00"))
+                    if (datetime.now(checked_at.tzinfo) - checked_at).total_seconds() < 6 * 3600:
+                        continue
+                except Exception:
+                    pass
         try:
             job, reason = candidate_job(entry)
         except Exception as exc:
             # A network or parsing error is retried on the next poll.
-            log(f"Temporary verification error for a listing item: {exc}")
+            retryable_count += 1
+            log(f"Temporary verification error for a listing item (will retry): {exc}")
             continue
         if job is None:
             state["done"][discovery_key] = {
                 "status": "skipped", "reason": reason,
-                "checked_at": datetime.utcnow().isoformat(timespec="seconds") + "Z"
+                "checked_at": datetime.utcnow().isoformat(timespec="seconds") + "Z",
+                "retryable": True
             }
             save_state(state)
             continue
@@ -689,12 +755,17 @@ def discover_next(state: dict) -> dict | None:
             continue
         job["discovery_key"] = discovery_key
         return job
+    log(f"Discovery summary: checked={checked_count}, temporary_errors={retryable_count}, no_verified_match.")
     return None
 
 def self_test() -> None:
     assert CONFIG["youtube_channel_handle"] == "@india_jobs_1"
     assert CONFIG["expected_youtube_channel_id"] == "UC-yrS6hTZQtlL8AyhkYxnEg"
     assert host_allowed("https://ssc.gov.in/") is True
+    assert any(host_allowed(u) for u in _candidate_urls_from_anchor(
+        BeautifulSoup('<a href="/out?url=https%3A%2F%2Fssc.gov.in%2Fnotice.pdf">Official notification</a>', "html.parser").a,
+        "https://www.freejobalert.com/sample/"
+    ))
     assert host_allowed("https://www.freejobalert.com/") is False
     assert host_allowed("http://ssc.gov.in/") is False
     assert parse_vacancies("Total number of vacancies: 1,250", "") == 1250
@@ -721,7 +792,7 @@ def main() -> None:
     if not job:
         job = discover_next(state)
         if not job:
-            log("No new verified India-wide mass recruitment with 500+ vacancies was found.")
+            log(f"No new verified India-wide recruitment with {CONFIG['min_vacancies']:,}+ vacancies was found. No upload was attempted.")
             return
         state["pending"] = job
         save_state(state)
