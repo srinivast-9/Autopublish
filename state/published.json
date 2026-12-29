@@ -2186,6 +2186,36 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-29",
+      "kind": "puzzle",
+      "topic_id": "puzzle-Z1Sc4",
+      "title": "Can You Find Mate in 1? | Chess Puzzle",
+      "video_id": "PGNMrQJA5CI",
+      "url": "https://www.youtube.com/watch?v=PGNMrQJA5CI",
+      "published_at": "2026-12-29T19:21:54.983440+05:30",
+      "qa": {
+        "duration_seconds": 27.42,
+        "bytes": 1839065,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "Z1Sc4",
+      "puzzle_rating": 1783,
+      "puzzle_signature": "06f8535b6ed2164b27c85023052e21a09dc1e5fc9685fd546d180e1c8b771e5b",
+      "puzzle_position_signature": "249a93cf7d4d1b0b25185e57ae1eb66b81f6a3b28d13ca1e0a2f42e3e9cfb682",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "mateIn1",
+        "oneMove"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-online",
+      "start_position_thumbnail_set": true
     }
   ]
 }
