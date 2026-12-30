@@ -2216,6 +2216,33 @@
       "puzzle_primary_theme": null,
       "music_track": "ncs-online",
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-30",
+      "kind": "opening",
+      "topic_id": "opera-deflection-rook-battery",
+      "title": "Deflection and the Rook Battery: A Complete Tactical Combination",
+      "video_id": "-2J7oJlKNN4",
+      "url": "https://www.youtube.com/watch?v=-2J7oJlKNN4",
+      "published_at": "2026-12-30T23:51:23.718969+05:30",
+      "qa": {
+        "duration_seconds": 277.42,
+        "bytes": 14749204,
+        "width": 1920,
+        "height": 1080,
+        "checkmate_confirmed": true,
+        "plies": 33,
+        "music_included": false
+      },
+      "puzzle_id": null,
+      "puzzle_rating": null,
+      "puzzle_signature": null,
+      "puzzle_position_signature": null,
+      "puzzle_source": null,
+      "puzzle_themes": [],
+      "puzzle_primary_theme": null,
+      "music_track": null,
+      "start_position_thumbnail_set": true
     }
   ]
 }
