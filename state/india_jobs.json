@@ -489,7 +489,7 @@
     "17a20f1092ce3d13eedcb94a": {
       "status": "skipped",
       "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
-      "checked_at": "2026-12-29T11:28:58Z",
+      "checked_at": "2026-12-30T00:55:43Z",
       "retryable": true
     },
     "5b71b33f29a626179ebc0c3c": {
@@ -801,7 +801,7 @@
     "b365b935981434558628fb56": {
       "status": "skipped",
       "reason": "No approved recruiting-organisation link was present",
-      "checked_at": "2026-12-29T11:31:55Z",
+      "checked_at": "2026-12-30T00:58:29Z",
       "retryable": true
     },
     "b9a26f5b86e1242c5f6364cc": {
@@ -880,6 +880,18 @@
       "status": "skipped",
       "reason": "No approved recruiting-organisation link was present",
       "checked_at": "2026-12-29T19:09:21Z",
+      "retryable": true
+    },
+    "5178a52703182295a7aa4391": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-30T00:48:24Z",
+      "retryable": true
+    },
+    "d9bfa1d008cd8c00cb7e3ef9": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2026-12-30T00:48:24Z",
       "retryable": true
     }
   },
