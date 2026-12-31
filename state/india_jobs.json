@@ -983,6 +983,12 @@
       "reason": "No approved recruiting-organisation link was present",
       "checked_at": "2026-12-30T22:25:41Z",
       "retryable": true
+    },
+    "f5497712c63dd6556941aec4": {
+      "status": "skipped",
+      "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
+      "checked_at": "2026-12-31T02:55:23Z",
+      "retryable": true
     }
   },
   "pending": null
