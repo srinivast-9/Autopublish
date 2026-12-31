@@ -2243,6 +2243,37 @@
       "puzzle_primary_theme": null,
       "music_track": null,
       "start_position_thumbnail_set": true
+    },
+    {
+      "target_date": "2026-12-31",
+      "kind": "puzzle",
+      "topic_id": "puzzle-8adJs",
+      "title": "Find the Hidden Mate in 1",
+      "video_id": "xccTG_GXmRU",
+      "url": "https://www.youtube.com/watch?v=xccTG_GXmRU",
+      "published_at": "2026-12-31T21:12:30.133480+05:30",
+      "qa": {
+        "duration_seconds": 27.52,
+        "bytes": 1722924,
+        "width": 1080,
+        "height": 1920,
+        "checkmate_confirmed": true,
+        "plies": 1,
+        "music_included": true
+      },
+      "puzzle_id": "8adJs",
+      "puzzle_rating": 2003,
+      "puzzle_signature": "04dcc29c0cc74c792929c233c0e426390049e4cdf33bad2aa282aefe08d1824d",
+      "puzzle_position_signature": "3bda8e03ed88e349515219e3c94e6739224d42f17eb964af81aeb61c43745cc0",
+      "puzzle_source": "open_puzzle_feed",
+      "puzzle_themes": [
+        "oneMove",
+        "mateIn1",
+        "queenEndgame"
+      ],
+      "puzzle_primary_theme": null,
+      "music_track": "ncs-done",
+      "start_position_thumbnail_set": true
     }
   ]
 }
