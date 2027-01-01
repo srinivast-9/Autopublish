@@ -26,6 +26,8 @@ from html import unescape
 import edge_tts
 import fitz
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 from PIL import Image, ImageDraw, ImageFont
 from google.auth.transport.requests import Request
@@ -39,7 +41,7 @@ STATE_PATH = ROOT / "state/india_jobs.json"
 WORK = ROOT / "output/india_jobs"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.readonly"]
-TIMEOUT = 25
+TIMEOUT = 12
 USER_AGENT = "BharatHiringBrief/1.0 (recruitment-notice verification; contact via repository)"
 
 STATE_NAMES = [
@@ -65,6 +67,13 @@ DATE_FORMATS = ("%d/%m/%Y", "%d-%m-%Y", "%d.%m.%Y",
 
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
+# Retry transient network/server failures for idempotent GETs only.
+_retry = Retry(total=1, connect=1, read=1, status=1, backoff_factor=0.6,
+               status_forcelist=(429, 500, 502, 503, 504),
+               allowed_methods=frozenset(["GET"]), raise_on_status=False)
+_adapter = HTTPAdapter(max_retries=_retry, pool_connections=20, pool_maxsize=20)
+SESSION.mount("https://", _adapter)
+SESSION.mount("http://", _adapter)
 
 def log(message: str) -> None:
     print(f"[IndiaJobs] {message}", flush=True)
@@ -118,7 +127,7 @@ def _candidate_urls_from_anchor(anchor, page_url: str) -> list[str]:
             raw_values.append(str(value).strip())
     onclick = anchor.get("onclick", "")
     if onclick:
-        raw_values.extend(re.findall(r"""https?://[^\\s"'<>\\)]+""", str(onclick)))
+        raw_values.extend(re.findall(r"""https?://[^\s"'<>\)]+""", str(onclick)))
     results = []
     for raw in raw_values:
         raw = unescape(raw).replace("&amp;", "&")
@@ -169,7 +178,7 @@ def official_links_from_discovery(article_url: str) -> list[str]:
             scored[url] = min(priority, scored.get(url, 9))
     # Also inspect structured metadata and embedded JSON values for direct
     # official URLs; only allowlisted HTTPS destinations survive.
-    for raw in re.findall(r"""https?[^"'\\s<>]+""", response.text):
+    for raw in re.findall(r"""https?[^"'\s<>]+""", response.text):
         candidate = unescape(raw).replace("\\/", "/").replace("&amp;", "&")
         candidate = candidate.rstrip("),;")
         if host_allowed(candidate):
@@ -713,7 +722,21 @@ def discover_next(state: dict) -> dict | None:
     log(f"Discovered {len(entries)} candidate detail links from the configured listing pages.")
     checked_count = 0
     retryable_count = 0
-    for entry in entries[:CONFIG["max_discovery_entries"]]:
+    # Walk the full feed in bounded rotating batches. A fixed first-page slice
+    # repeatedly starved later notices whenever early entries were stale/skipped.
+    limit = max(1, int(CONFIG.get("max_discovery_entries", 160)))
+    offset = int(state.get("scan_offset", 0)) % max(1, len(entries))
+    if entries:
+        batch = (entries[offset:offset + limit] if offset + limit <= len(entries)
+                 else entries[offset:] + entries[:(offset + limit) % len(entries)])
+        state["scan_offset"] = (offset + len(batch)) % len(entries)
+        save_state(state)
+    else:
+        batch = []
+        state["scan_offset"] = 0
+        save_state(state)
+    log(f"Scanning batch {offset + 1}-{min(offset + len(batch), len(entries))} of {len(entries)}; next batch starts at {state['scan_offset'] + 1}.")
+    for entry in batch:
         checked_count += 1
         source_ref = entry.get("link", "")
         if not source_ref:
@@ -762,10 +785,12 @@ def self_test() -> None:
     assert CONFIG["youtube_channel_handle"] == "@india_jobs_1"
     assert CONFIG["expected_youtube_channel_id"] == "UC-yrS6hTZQtlL8AyhkYxnEg"
     assert host_allowed("https://ssc.gov.in/") is True
-    assert any(host_allowed(u) for u in _candidate_urls_from_anchor(
-        BeautifulSoup('<a href="/out?url=https%3A%2F%2Fssc.gov.in%2Fnotice.pdf">Official notification</a>', "html.parser").a,
+    extracted = _candidate_urls_from_anchor(
+        BeautifulSoup("""<a href="/out?url=https%3A%2F%2Fssc.gov.in%2Fnotice.pdf" onclick="window.open('https://upsc.gov.in/files/notice.pdf')">Official notification</a>""", "html.parser").a,
         "https://www.freejobalert.com/sample/"
-    ))
+    )
+    assert any(host_allowed(u) and "ssc.gov.in" in u for u in extracted)
+    assert any(host_allowed(u) and "upsc.gov.in" in u for u in extracted)
     assert host_allowed("https://www.freejobalert.com/") is False
     assert host_allowed("http://ssc.gov.in/") is False
     assert parse_vacancies("Total number of vacancies: 1,250", "") == 1250
