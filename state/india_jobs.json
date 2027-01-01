@@ -1049,6 +1049,18 @@
       "reason": "No approved recruiting-organisation link was present",
       "checked_at": "2026-12-31T19:05:03Z",
       "retryable": true
+    },
+    "7c69a8126fd0bfd002a1da28": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T00:47:41Z",
+      "retryable": true
+    },
+    "01f497acaa745b96cd1f254e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T00:53:19Z",
+      "retryable": true
     }
   },
   "pending": null
