@@ -915,7 +915,7 @@
     "4cef9de3f390e7838d85c657": {
       "status": "skipped",
       "reason": "No approved recruiting-organisation link was present",
-      "checked_at": "2026-12-31T11:19:06Z",
+      "checked_at": "2027-01-01T22:20:09Z",
       "retryable": true
     },
     "b29b06a19bbec59f662e3294": {
@@ -1931,8 +1931,962 @@
       "reason": "No approved recruiting-organisation link was present",
       "checked_at": "2027-01-01T16:16:36Z",
       "retryable": true
+    },
+    "614377dece8f90a934bd3b6d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "10e057b1c6ecaa573acd1624": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "94b883c0a4457cbf0bd5ad64": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "d5a27b84a8da7741fe3f9839": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "ec939e8c1f75d5d5a2d42540": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "e4708d26e77862aaca74e2af": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "9734606d06eccdf26037a7ee": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:19:59Z",
+      "retryable": true
+    },
+    "ca14faf196f03a25668f4a13": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "f8585b496e828efdea9356c5": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "fc092cd7e292ed61017792aa": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "25fc283ba18e6062e46b5a0d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "67123f21ae51a58a344fb9ef": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "b2ff7164a193d1912aac87ad": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "32dd304e221633f9757fddf7": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "ed57236b32be11bf2a01f03f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "0ae55481aa3b9b04e6d3965d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "b9dbcc64aba3833b471cd57b": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:00Z",
+      "retryable": true
+    },
+    "f726530c7281a37307e3e41f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "a4aacdb56e5b5f566356765b": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "e938d1b1e2276d79b55f8ac0": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "c75ae3572dfcdb3cdd3aea9d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "e959c6b2d565ea1223ffa0d2": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "d251b0678597ce85f17aaacd": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "e763c308cedfa661e7d9ae18": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "b78697243cb5a952d5bb5edc": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "a2623b3700057e91636e88ce": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "031327d9112a7fb1febb3361": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "82ac147a54d9a9c512ce3e60": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:01Z",
+      "retryable": true
+    },
+    "709b03ce4f6d5f12340624b8": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:02Z",
+      "retryable": true
+    },
+    "daf6ca95b316ee4e0bb92aba": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:02Z",
+      "retryable": true
+    },
+    "648c7d2e5490856f23c3c8c6": {
+      "status": "skipped",
+      "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
+      "checked_at": "2027-01-01T22:20:05Z",
+      "retryable": true
+    },
+    "9d45b65f57eccf9abbb221e1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:05Z",
+      "retryable": true
+    },
+    "a3c84b9e8ac05bfe21d4d0ad": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:05Z",
+      "retryable": true
+    },
+    "8f232335ef2b0c8665d943c8": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "4f1f398e1ce356214811a944": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "4de62e0bb6ccb164836d7af4": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "794918b9026099f6d6cf3d39": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "a13a0f4ef8e9244b462961b1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "a4156feec71843e2f835603d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "e96c41e1aeb697d598b522ab": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "6851593607e9ce6937eb0036": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "5dbc646a62c501f9acf8bf6c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "ba4c0d69240a3ce9abbd836d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:06Z",
+      "retryable": true
+    },
+    "4cb4fc02474bc1a63aa6fd75": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "e410b60198ef0106962266c8": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "9b4c59fd8cb5010ea3fde28f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "2c5822339d97cfad29e38e6c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "167bd06000f7075bc4406771": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "185a52efe62539df72e3c799": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "89a6aab84a0e806d3e616025": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "8a224d91690db8b648ddd95f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "5d8f73b087a489490e069f78": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "6f19fbdbd7fc1edc4874e034": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:07Z",
+      "retryable": true
+    },
+    "e849e4d0a148ee817077d215": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "fc841ae1f8428fd4b8b781b1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "370dbe05c64dea899ed571c5": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "19e0ecc5963ea3e84c51b35a": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "b57889e5dc70b08bbb659d0e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "7a3d0378d7761271e9c3e93d": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "ea9d2e986e7ba39f43420e56": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "e8a42412fc0aec48fde6c147": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "37dd41f1307b75ebe66b188f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "cf60f16424e692fc7e11a0a5": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:08Z",
+      "retryable": true
+    },
+    "a45a33c083b4578d9d83e964": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "1c3ddb0624f6cc5b04452795": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "f081888ef6b95aaa7588bd89": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "f2faecf7a1369a87f8d5e317": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "ba067932256a69bfce51ebb5": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "e1a5511d74f69efa52488776": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "f56076e68802ad45dcdeb3ec": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "78a3f36cd75cbd9955f388b8": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "b6fb7e1950b9cbcb29060385": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "e2c8024debfe256d7c6d4400": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "2433c6c583a0a435a1865d6a": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "f759530c5a7c5caa0405826a": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:09Z",
+      "retryable": true
+    },
+    "438225e215b91ba1211a0448": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "bdc5fd40b25bcada4ff1f571": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "5ef81d9c738087972656e000": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "4d00002047e8026747dd42c3": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "d0e7a67c05686eb5723fdb1b": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "2a03bf4d5aa07d4f53d06fa7": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "a707ab0d5f8cf0d830b0057c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "49b8d3c7a05c171a6aea0fc0": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "6fe2822b63f10c1916169693": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "a4e178bf94f05d11679074f9": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "468219a3b00bf7899d696566": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:10Z",
+      "retryable": true
+    },
+    "f8628152789c42e598b4abe0": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "39ee4b5a4568ca1d48983f27": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "4a79db35ba4051048a75911e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "6d1d8f99ddc056c81fe50f99": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "9a3a8c6928481576345973a9": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "1f77bfc7b3d4cc18ba72cfc1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "6ffb0971c5a8e113d2ab023e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:11Z",
+      "retryable": true
+    },
+    "851b677c4701e9b1c2e42701": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:12Z",
+      "retryable": true
+    },
+    "b77209379d503b819e4c76b1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:12Z",
+      "retryable": true
+    },
+    "4e241332bcdbcc2e95efae9e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:12Z",
+      "retryable": true
+    },
+    "00e96fb11f9c9c948dbf4379": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:12Z",
+      "retryable": true
+    },
+    "c15b20e1b6013584de565557": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:12Z",
+      "retryable": true
+    },
+    "dd1317cd837c0cfe318fcd25": {
+      "status": "skipped",
+      "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "804407f0c7614a7c5c09fb9f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "d8abf21219eb4d22a7168875": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "6af81efe9a6662da8dd80e62": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "944b83833654fe24daedadc9": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "d2293b9cdbdef61a1779145c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "b76fe7b9e085ee43279f5065": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "779290c28d13cae20a286522": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "231ba4e4b68087b7a4dec7ac": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:15Z",
+      "retryable": true
+    },
+    "8681b9c5dee2073748004b55": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "27ea9a033a7cb40646714cfa": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "0bb2f490a8981c99aff555d3": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "644b288991dd416358338a59": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "bfdf389bb9fd27ae071ce071": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "48429597de194422797df08f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "8a41da75a03be2f3bcdce71c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "5d1dd728c2087d6d6464f6e3": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "ea47d390327c52417e2edd4a": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:16Z",
+      "retryable": true
+    },
+    "7fd0fcc5f1c0de76b939056a": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "c4623dbc6ed1dac3a603bcf9": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "8b6a8e7ce4c19f74858fddd7": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "24f340665561f0d7cd61a94c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "536aecfdc9175e532fa3335c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "db598d2e30dece494c1f725f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "60e1bcec6ca13c502fa41a77": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "ffbb7a8c7a9257dea3a7dc5c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:17Z",
+      "retryable": true
+    },
+    "fc09f978ea1357e9176be0c5": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "28bcb00e7cba4cb17116b61c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "3b7ae4e73191c7d5974359cd": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "ce9ca8f6eecf73fdf628e590": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "a8d844e8b8b91c7ba9bbf8da": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "1b465f7e560eeee3d7bec9a1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "a9c5b0de6ac00705b66c016c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "a9a715c751ad103d0adc4fba": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "80f743083bdb91e21277db3c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "f19eacff45a5218d7f924b36": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "263f14958cdce9f6ac83792e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "b76fb3be97ad7ea0c41dd176": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "4844e15bfb407778683ff225": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:18Z",
+      "retryable": true
+    },
+    "dfe9b53833524861f3ffb4ad": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "ec3a807ed8903dcd4ba0f54e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "1fd9a7fe774ca88686f2f62f": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "bc4802f49beb12fe7f7b7c04": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "4d4efc1da805aa7b779ef3c3": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "18a4df027af4caeefeba9de6": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "84fc995f844fec10a1c3d0f0": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "e011c4f808ad3816f62dbe81": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "dee2e894fd55f86d2d97308c": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "c0f447f63ee10b85913cd298": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "d5ed84aeb7459b4443417bc1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:19Z",
+      "retryable": true
+    },
+    "e9718b9ff011eec08a5a91d0": {
+      "status": "skipped",
+      "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "8f4055d8f830beeeeb6e0dbd": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "d88b9883762c28104f0c3342": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "d258bfaa87234b70c1f619c1": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "78ae1e344b0d0944a69da4e4": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "a2e9f54b7376b19e7c8ecb0e": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:25Z",
+      "retryable": true
+    },
+    "5f5f98b320770e6ba9964f05": {
+      "status": "skipped",
+      "reason": "No notice passed the vacancy, nationwide-scope and official-source checks",
+      "checked_at": "2027-01-01T22:20:26Z",
+      "retryable": true
+    },
+    "641f2c3faa78c01b96cb52c6": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:26Z",
+      "retryable": true
+    },
+    "2f200fc1c69f020ea5d04328": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:27Z",
+      "retryable": true
+    },
+    "a2e735dbae658a3690269748": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:27Z",
+      "retryable": true
+    },
+    "48115ce24ab732ff9d9ade4b": {
+      "status": "skipped",
+      "reason": "No approved recruiting-organisation link was present",
+      "checked_at": "2027-01-01T22:20:27Z",
+      "retryable": true
     }
   },
   "pending": null,
-  "scan_offset": 320
+  "scan_offset": 480
 }
